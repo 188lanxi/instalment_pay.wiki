@@ -4,7 +4,7 @@
 每个合作方申请自己的第三方编号channelNo,公钥,私钥    
 申请请注明是【测试环境】or【正式环境】  
 请提供收件邮箱至业务对接人（运营或者市场）（邮件无固定格式）  
-测试环境： http://wx.188lanxi.com/instalmentpay
+测试环境： http://wx.188lanxi.com/instalmentpay  
 生产环境地址：  
 ### 2. 传参说明
 1. 接口只接受post请求。  
