@@ -19,7 +19,8 @@
 退款能对90天内（见注1、2）的消费做（包括当天），支持部分退货或全额退货，到账时间较长，  
 一般1-10天（多数发卡行5天内，但工行可能会10天），所有银行都支持。  
 注1：以上的天均指清算日，一般前一日23点至当天23点为一个清算日。  
-
+# 接口调用java示例
+git地址:https://github.com/188lanxi/InstalmentPayDemo.git
 
 # 支付流程
 ![流程图](https://raw.githubusercontent.com/wiki/188lanxi/instalment_pay/images/pay.jpg)
