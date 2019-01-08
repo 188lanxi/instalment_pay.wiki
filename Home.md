@@ -21,7 +21,15 @@
 注1：以上的天均指清算日，一般前一日23点至当天23点为一个清算日。  
 # 接口调用java示例
 git地址:https://github.com/188lanxi/InstalmentPayDemo.git
-
+# 测试环境银行卡号
+华夏银行贷记卡：6226388000000095  
+    手机号：18100000000  
+    cvn2：248  
+    有效期：1219（后台接口注意格式YYMM需倒一下）  
+    短信验证码：111111（先点获取验证码之后再输入）  
+    证件类型：01  
+    证件号：510265790128303  
+    姓名：张三  
 # 支付流程
 ![流程图](https://raw.githubusercontent.com/wiki/188lanxi/instalment_pay/images/pay.jpg)
 
