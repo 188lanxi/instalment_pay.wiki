@@ -30,7 +30,7 @@ git地址:https://github.com/188lanxi/InstalmentPayDemo.git
     证件类型：01  
     证件号：510265790128303  
     姓名：张三  
-金额10~1000,分期期数传6
+## 金额10~1000,分期期数传6
 # 支付流程
 ![流程图](https://raw.githubusercontent.com/wiki/188lanxi/instalment_pay/images/pay.jpg)
 
